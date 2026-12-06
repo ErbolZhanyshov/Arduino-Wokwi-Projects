@@ -1,5 +1,15 @@
 # ⏰ Game-Locked Smart Alarm Clock
 
+<p align="center">
+  <img src="images/alarm_photo.png" width="700">
+</p>
+
+<p align="center">
+  <img src="images/alarm_photo2.png" width="32%">
+  <img src="images/alarm_photo3.png" width="32%">
+  <img src="images/alarm_photo4.png" width="32%">
+</p>
+
 An ESP32-based smart alarm clock developed in **Wokwi**. To turn off the alarm, users must complete a mini-game and reach **5 points**.
 
 ## ✨ Features
