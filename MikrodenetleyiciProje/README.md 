@@ -1,5 +1,9 @@
 # 🎮 Microcontroller Mini Game Console
 
+\<p align="center">   \<img src="images/image.png" width="700"> \</p>
+
+\<p align="center">   \<img src="images/imagecopy.png" width="32%">   \<img src="images/imagecopy2.png" width="32%"> \</p>
+
 A multi-game mini console developed for a **Microcontroller course** using Arduino Uno, a 32x8 MAX7219 LED Matrix, a 128x64 SSD1306 OLED Display, three push buttons, and a buzzer.
 
 Built and tested in **Wokwi**, featuring three interactive mini-games.
@@ -20,12 +24,12 @@ Built and tested in **Wokwi**, featuring three interactive mini-games.
 
 ## 🔧 Hardware & Libraries
 
-| Component | Arduino Pin |
-|---|---|
-| MAX7219 (DIN, CS, CLK) | 11, 10, 13 |
-| OLED (SDA, SCL) | A4, A5 |
-| Buzzer | 9 |
-| Buttons (Up, Down, Confirm) | 2, 3, 4 |
+| Component                   | Arduino Pin |
+| --------------------------- | ----------- |
+| MAX7219 (DIN, CS, CLK)      | 11, 10, 13  |
+| OLED (SDA, SCL)             | A4, A5      |
+| Buzzer                      | 9           |
+| Buttons (Up, Down, Confirm) | 2, 3, 4     |
 
 **Libraries:** `SPI.h`, `Wire.h`, `Adafruit_GFX.h`, `Adafruit_SSD1306.h`
 
@@ -36,7 +40,7 @@ Built and tested in **Wokwi**, featuring three interactive mini-games.
 3. Navigate using Up / Down.
 4. Press Confirm to start a game.
 
-**Wokwi Project:** [Open Simulation](ADD_YOUR_WOKWI_LINK_HERE)
+[**▶ Open Wokwi Simulation**](ADD_YOUR_WOKWI_LINK_HERE)
 
 ---
 
