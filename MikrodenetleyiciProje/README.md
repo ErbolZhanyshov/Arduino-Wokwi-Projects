@@ -45,7 +45,7 @@ Built and tested in **Wokwi**, featuring three interactive mini-games.
 3. Navigate using Up / Down.
 4. Press Confirm to start a game.
 
-[**▶ Open Wokwi Simulation**](ADD_YOUR_WOKWI_LINK_HERE)
+[**▶ Open Wokwi Simulation**](https://wokwi.com/projects/466617840615829505)
 
 ---
 
